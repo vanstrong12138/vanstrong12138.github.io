@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="李博宇的中文简历。求职方向为机器人算法和软件工程，主要经历包括松灵机器人、端侧感知、SLAM、机械臂运动学及 RoboMaster。">
+  <link rel="canonical" href="https://vanstrong12138.github.io/resume-zh.html">
+  <link rel="alternate" hreflang="en" href="https://vanstrong12138.github.io/resume.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://vanstrong12138.github.io/resume-zh.html">
+  <title>李博宇 | 中文简历</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/resume.css">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <script src="/assets/resume.js" defer></script>
+</head>
+<body class="resume-page">
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="masthead">
+    <div class="shell topbar">
+      <a class="site-name" href="/">Khalil Lee</a>
+      <nav aria-label="主导航">
+        <a href="/">主页</a>
+        <a href="/projects/">项目</a>
+        <a href="/notes/">技术笔记</a>
+        <a href="/resume-zh.html" aria-current="page">简历</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell resume-shell" id="main">
+    <div class="resume-toolbar">
+      <a class="resume-language" href="/resume.html" hreflang="en" lang="en">English résumé</a>
+      <a class="download-button" href="/assets/boyu-li-resume-zh.pdf" download>下载中文 PDF</a>
+      <button class="print-button" type="button" hidden>打印简历</button>
+    </div>
+
+    <article class="resume">
+      <header class="resume-heading">
+        <h1>李博宇</h1>
+        <p class="resume-role">机器人算法工程师 / 机器人软件工程师</p>
+        <p class="resume-links"><a href="https://vanstrong12138.github.io/">vanstrong12138.github.io</a><a href="https://github.com/vanstrong12138">github.com/vanstrong12138</a></p>
+      </header>
+
+      <p class="resume-summary">主要从事机器人端侧感知、视觉与激光 SLAM、机械臂运动学开发。熟悉 C++ 和 ROS/ROS 2，具备从模型训练、量化部署和传感器标定，到实机集成与生产测试的工程经验。</p>
+
+      <section class="resume-section" aria-labelledby="agilex">
+        <h2 id="agilex">工作经历</h2>
+        <div class="resume-entry">
+          <div class="resume-entry-heading">
+            <h3>东莞松灵科技有限公司深圳分公司</h3>
+            <p class="resume-date"><time datetime="2025-06">2025.06</time> - <time datetime="2026-11">2026.11</time></p>
+          </div>
+          <p class="resume-position">机器人开发工程师（ROS）</p>
+          <ul class="resume-bullets">
+            <li><strong>端侧感知。</strong> 主导轻量级关键点检测与描述模型的架构设计和训练，将参数量控制在 200 万以内。对比评估匹配精度与关键点重复率，并通过 RKNN 在 RK3588 上部署量化模型。</li>
+            <li><strong>视觉 SLAM。</strong> 设计面向 Rockchip 的视觉 SLAM 流水线，完成相机与 IMU 的硬件时间同步，并在测试序列上评估和优化延迟、定位精度与鲁棒性。</li>
+            <li><strong>激光 SLAM 与导航。</strong> 开发轮足机器人上位机软件，完成传感器接入与标定。基于 GLIM 实现三维建图与定位，以 Nav2 实现路径规划与避障，并制作 Linux 镜像、容器和自动化生产测试用例。</li>
+            <li><strong>机械臂运动学。</strong> 使用 C++、Eigen 开发 6/7 自由度机械臂解析逆运动学，并提供 Python 绑定。参与关节限位处理、连续解选择及开放词汇抓取功能开发。</li>
+          </ul>
+          <p class="resume-web-only resume-context">还参与了单目三维手部姿态与形状估计原型、移动底盘 SDK 组件，以及机械臂与底盘的技术演示和教程开发。</p>
+        </div>
+      </section>
+
+      <section class="resume-section" aria-labelledby="robomaster">
+        <h2 id="robomaster">RoboMaster 机甲大师赛</h2>
+        <div class="resume-entry">
+          <h3>自主移动与决策系统</h3>
+          <p class="resume-position">算法组组长 · 哨兵组全国二等奖</p>
+          <p class="resume-description">主导自主移动与决策软件开发。在 NVIDIA Jetson 上集成三维激光雷达、IMU 和 HDL Localization，实现先验地图定位导航与基于决策树的自主行为。</p>
+          <p class="resume-description">另负责一支参赛队伍的云台软件，该队获全国三等奖。</p>
+          <p class="resume-web-only resume-context">组织校内实验室成员备赛，并指导新成员开展机器人软件开发。</p>
+        </div>
+      </section>
+
+      <section class="resume-section resume-web-only" aria-labelledby="projects-title">
+        <h2 id="projects-title">开源项目与研究</h2>
+        <div class="resume-entry">
+          <h3><a href="https://github.com/vanstrong12138/robotic_arm_kinematics">七自由度机械臂解析逆运动学</a></h3>
+          <p class="resume-description">参与基于臂角参数化的 C++17 求解器开发，支持关节限位、Python 绑定与 ROS 2 可视化。仓库基准对 1,000 个可达目标进行冷启动测试，中位求解时间为 0.386 ms。</p>
+        </div>
+        <div class="resume-entry">
+          <h3><a href="https://github.com/vanstrong12138/trt_yolo">Jetson Orin 上的 TensorRT 推理</a></h3>
+          <p class="resume-description">将 YOLOv8 和 YOLO11 接入 ROS 2 Humble，支持 TensorRT 引擎序列化和相机流推理，覆盖目标检测、分割与关键点估计。</p>
+        </div>
+        <div class="resume-entry">
+          <h3>进行中的研究 · 学习式局部特征</h3>
+          <p class="resume-description">使用 PyTorch 训练轻量级关键点与描述子模型，通过对照实验分析特征匹配、关键点定位及低视差对相对位姿估计的影响。</p>
+        </div>
+      </section>
+
+      <section class="resume-section" aria-labelledby="skills-title">
+        <h2 id="skills-title">专业技能</h2>
+        <dl class="resume-skills">
+          <div><dt>软件开发</dt><dd>C++、Python、Linux、ROS/ROS 2、Eigen、Docker、CI/CD</dd></div>
+          <div><dt>端侧感知</dt><dd>PyTorch、OpenCV、RKNN、TensorRT、Rockchip、NVIDIA Jetson</dd></div>
+          <div><dt>机器人算法</dt><dd>视觉与激光 SLAM、传感器标定与融合、GLIM、Nav2、解析逆运动学</dd></div>
+        </dl>
+      </section>
+
+      <section class="resume-section" aria-labelledby="education-title">
+        <h2 id="education-title">教育与实习</h2>
+        <div class="resume-entry">
+          <div class="resume-entry-heading">
+            <h3>重庆理工大学</h3>
+            <p class="resume-date"><time datetime="2021-09">2021.09</time> - <time datetime="2025-06">2025.06</time></p>
+          </div>
+          <p class="resume-description">机械电子工程本科 · 专业排名前 30%（58/198）。</p>
+          <p class="resume-description resume-web-only">获校开拓杯本科生组特等奖，通过大学英语四、六级。</p>
+        </div>
+        <div class="resume-entry">
+          <div class="resume-entry-heading">
+            <h3>重庆宇普西龙科技有限公司</h3>
+            <p class="resume-date"><time datetime="2024-11">2024.11</time> - <time datetime="2025-03">2025.03</time></p>
+          </div>
+          <p class="resume-description">ROS 开发实习生 · 多机器人协同、激光雷达与相机联合标定、三维定位。</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="shell footer">
+    <span>李博宇</span>
+    <a href="https://github.com/vanstrong12138">GitHub 主页</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Boyu Li (Khalil Lee), robotics algorithms and software engineer. AgileX Robotics experience, RoboMaster projects, and an English résumé for download.">
+  <link rel="canonical" href="https://vanstrong12138.github.io/resume.html">
+  <link rel="alternate" hreflang="en" href="https://vanstrong12138.github.io/resume.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://vanstrong12138.github.io/resume-zh.html">
+  <title>Résumé | Boyu Li (Khalil)</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/resume.css">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <script src="/assets/resume.js" defer></script>
+</head>
+<body class="resume-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell topbar">
+      <a class="site-name" href="/">Khalil Lee</a>
+      <nav aria-label="Main navigation">
+        <a href="/">About</a>
+        <a href="/projects/">Projects</a>
+        <a href="/notes/">Notes</a>
+        <a href="/resume.html" aria-current="page">Résumé</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell resume-shell" id="main">
+    <div class="resume-toolbar">
+      <a class="resume-language" href="/resume-zh.html" hreflang="zh-CN" lang="zh-CN">中文版</a>
+      <a class="download-button" href="/assets/boyu-li-resume.pdf" download>Download résumé (PDF)</a>
+      <button class="print-button" type="button" hidden>Print résumé</button>
+    </div>
+
+    <article class="resume">
+      <header class="resume-heading">
+        <h1>Boyu <strong>Li</strong></h1>
+        <p class="resume-role">Robotics Algorithms &amp; Software Engineer</p>
+        <p class="resume-links"><a href="https://vanstrong12138.github.io/">vanstrong12138.github.io</a><a href="https://github.com/vanstrong12138">github.com/vanstrong12138</a></p>
+      </header>
+
+      <p class="resume-summary">Robotics engineer specializing in embedded perception, visual and LiDAR SLAM, and manipulator kinematics. Builds and integrates C++ and ROS software on Rockchip and Jetson, from model training and sensor calibration to robot deployment and production testing.</p>
+
+      <section class="resume-section" aria-labelledby="agilex">
+        <h2 id="agilex">Professional Experience</h2>
+        <div class="resume-entry">
+          <div class="resume-entry-heading">
+            <h3>AgileX Robotics, Shenzhen Branch</h3>
+            <p class="resume-date"><time datetime="2025-06">Jun 2025</time> – <time datetime="2026-11">Nov 2026</time></p>
+          </div>
+          <p class="resume-position">Robotics Development Engineer · ROS</p>
+          <ul class="resume-bullets">
+            <li><strong>Embedded perception.</strong> Led architecture design and training for a local feature detector and descriptor with under 2 million parameters. Evaluated matching accuracy and repeatability against established baselines and deployed quantized inference on RK3588 with RKNN.</li>
+            <li><strong>Visual SLAM.</strong> Designed a Rockchip visual SLAM pipeline, integrated hardware synchronization between the camera and IMU, and profiled latency, pose accuracy, and robustness on benchmark sequences.</li>
+            <li><strong>LiDAR SLAM and navigation.</strong> Developed the onboard stack for a wheeled-legged robot. Integrated and calibrated sensors, built 3D mapping and localization with GLIM, and implemented Nav2 planning and obstacle avoidance. Built Linux images, containers, and automated production tests.</li>
+            <li><strong>Manipulator kinematics.</strong> Developed analytical inverse kinematics for 6- and 7-DoF arms using C++ and Eigen, with Python bindings. Worked on joint-limit handling, continuous solution selection, and open-vocabulary grasping.</li>
+          </ul>
+          <div class="resume-web-only resume-context">
+            <p>Also prototyped monocular 3D hand pose and shape estimation, built mobile-base SDK components, and developed robotics demos and tutorials across arm and mobile-base product lines.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section" aria-labelledby="robomaster">
+        <h2 id="robomaster">RoboMaster</h2>
+        <div class="resume-entry">
+          <h3>Autonomous Mobility &amp; Decision-Making</h3>
+          <p class="resume-position">Algorithms Team Lead · National Second Prize, Sentry category</p>
+          <p class="resume-description">Led development of the autonomous mobility and decision-making stack. Integrated 3D LiDAR and IMU with HDL Localization on NVIDIA Jetson and implemented navigation on a prior map and decision-tree-based behaviors.</p>
+          <p class="resume-description">Also led gimbal software for a separate team entry that won National Third Prize.</p>
+          <p class="resume-web-only resume-context">Organized competition preparation and mentored new members of the university’s robotics lab.</p>
+        </div>
+      </section>
+
+      <section class="resume-section resume-web-only" aria-labelledby="projects-title">
+        <h2 id="projects-title">Public Projects &amp; Research</h2>
+        <div class="resume-entry">
+          <h3><a href="https://github.com/vanstrong12138/robotic_arm_kinematics">7-DoF Analytical Inverse Kinematics</a></h3>
+          <p class="resume-description">Contributed to a C++17 solver with an arm-angle parameterization, joint-limit handling, Python bindings, and ROS 2 visualization. The repository benchmark reports a median solve time of 0.386 ms across 1,000 reachable cold-start targets.</p>
+        </div>
+        <div class="resume-entry">
+          <h3><a href="https://github.com/vanstrong12138/trt_yolo">TensorRT Inference on Jetson Orin</a></h3>
+          <p class="resume-description">Integrated YOLOv8 and YOLO11 into ROS 2 Humble, with engine serialization and camera-stream inference for detection, segmentation, and keypoint estimation.</p>
+        </div>
+        <div class="resume-entry">
+          <h3>Research in Progress · Learned Local Features</h3>
+          <p class="resume-description">Trained lightweight keypoint and descriptor models in PyTorch and designed controlled experiments on feature matching, keypoint localization, and relative camera pose under low parallax.</p>
+        </div>
+      </section>
+
+      <section class="resume-section" aria-labelledby="skills-title">
+        <h2 id="skills-title">Technical Skills</h2>
+        <dl class="resume-skills">
+          <div><dt>Software</dt><dd>C++, Python, Linux, ROS, ROS 2, Eigen, Docker, CI/CD</dd></div>
+          <div><dt>Embedded perception</dt><dd>PyTorch, OpenCV, RKNN, TensorRT, Rockchip, NVIDIA Jetson</dd></div>
+          <div><dt>Robotics</dt><dd>Visual and LiDAR SLAM, sensor calibration and fusion, GLIM, Nav2, analytical inverse kinematics</dd></div>
+        </dl>
+      </section>
+
+      <section class="resume-section" aria-labelledby="education-title">
+        <h2 id="education-title">Education &amp; Early Experience</h2>
+        <div class="resume-entry">
+          <div class="resume-entry-heading">
+            <h3>Chongqing University of Technology</h3>
+            <p class="resume-date"><time datetime="2021-09">Sep 2021</time> – <time datetime="2025-06">Jun 2025</time></p>
+          </div>
+          <p class="resume-description">Bachelor’s degree in Mechatronics Engineering · Top 30% (58/198).</p>
+          <p class="resume-description resume-web-only">Kaituo Cup Grand Prize, undergraduate division · Passed CET-4 and CET-6.</p>
+        </div>
+        <div class="resume-entry">
+          <div class="resume-entry-heading">
+            <h3>Chongqing Yupuxilong Technology Co., Ltd.</h3>
+            <p class="resume-date"><time datetime="2024-11">Nov 2024</time> – <time datetime="2025-03">Mar 2025</time></p>
+          </div>
+          <p class="resume-description">ROS Development Intern · Multi-robot coordination, LiDAR–camera calibration, and 3D localization.</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="shell footer">
+    <span>Khalil Lee</span>
+    <a href="https://github.com/vanstrong12138">GitHub profile</a>
+  </footer>
+</body>
+</html>

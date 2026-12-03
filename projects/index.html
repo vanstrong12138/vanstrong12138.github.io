@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Robotics projects by Khalil Lee, including inverse kinematics, reinforcement learning, grasping, and teleoperation.">
+  <link rel="canonical" href="https://vanstrong12138.github.io/projects/">
+  <title>Projects | Khalil Lee</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell topbar">
+      <a class="site-name" href="/">Khalil Lee</a>
+      <nav aria-label="Main navigation">
+      <a href="/">About</a>
+      <a href="/projects/" aria-current="page">Projects</a>
+      <a href="/notes/">Notes</a>
+      <a href="/resume.html">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+<header class="page-intro">
+  <h1>Projects</h1>
+  <p class="lead">Open-source work on robot manipulation.</p>
+</header>
+<div class="project-details">
+  <article class="project-detail with-image" id="arm-kinematics">
+    <div>
+      <p class="category">Motion & control</p>
+      <h2>Robotic Arm Kinematics</h2>
+      <p>The solver parameterizes the arm angle for a spherical–revolute–spherical (S–R–S) arm. It uses analytical feasible intervals and a weighted one-dimensional optimization to select solutions within joint limits. The repository includes a C++ core, Python bindings, and a ROS 2 bridge.</p>
+      <p class="project-tools">C++17 · Eigen · pybind11 · ROS 2</p>
+      <a class="small-link" href="https://github.com/vanstrong12138/robotic_arm_kinematics">View source on GitHub</a>
+    </div>
+    <figure class="project-figure">
+      <a href="/assets/kinematics.jpg"><img src="/assets/kinematics.jpg" width="650" height="357" alt="A seven-joint arm and an interactive target marker in RViz" loading="lazy"></a>
+    </figure>
+  </article>
+  <article class="project-detail" id="piper-rl">
+    <div>
+      <p class="category">Simulation & learning</p>
+      <h2>PiPER Reach with Reinforcement Learning</h2>
+      <p>The task uses the distance between the gripper center and a target position. The examples run in MuJoCo and Genesis, and the Genesis version includes parallel simulated environments. The task focuses on reaching a position, with no orientation target.</p>
+      <p class="project-tools">Python · MuJoCo · Genesis</p>
+      <a class="small-link" href="https://github.com/vanstrong12138/Piper_rl">View source on GitHub</a>
+    </div>
+  </article>
+  <article class="project-detail with-image" id="graspgen">
+    <div>
+      <p class="category">Robot perception</p>
+      <h2>GraspGen</h2>
+      <p>GraspGen runs YOLOv8-Pose inference with TensorRT and uses principal component analysis to estimate an object orientation for grasping. The repository documents deployment on desktop and Jetson systems and integrates the pipeline with a PiPER arm.</p>
+      <p class="project-tools">C++ · ROS · TensorRT · YOLOv8-Pose</p>
+      <a class="small-link" href="https://github.com/vanstrong12138/GraspGen">View source on GitHub</a>
+    </div>
+    <figure class="project-figure">
+      <a href="/assets/grasp.jpg"><img src="/assets/grasp.jpg" width="650" height="361" alt="A grasp target and its coordinate axes shown in RViz" loading="lazy"></a>
+    </figure>
+  </article>
+  <article class="project-detail" id="telegestic">
+    <div>
+      <p class="category">Human–robot interaction</p>
+      <h2>TeleGestic</h2>
+      <p>TeleGestic combines a depth camera with a ROS-based PiPER setup. The camera supplies aligned color and depth frames, allowing the project to use hand observations as spatial input for robot teleoperation.</p>
+      <p class="project-tools">C++ · ROS · RGB-D</p>
+      <a class="small-link" href="https://github.com/vanstrong12138/TeleGestic">View source on GitHub</a>
+    </div>
+  </article>
+</div>
+  </main>
+  <footer class="shell footer">
+    <span>Khalil Lee</span>
+    <a href="https://github.com/vanstrong12138">GitHub profile</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="English technical notes on arm-angle inverse kinematics and reinforcement learning for the PiPER arm.">
+  <link rel="canonical" href="https://vanstrong12138.github.io/notes/">
+  <title>Technical Notes | Khalil Lee</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell topbar">
+      <a class="site-name" href="/">Khalil Lee</a>
+      <nav aria-label="Main navigation">
+      <a href="/">About</a>
+      <a href="/projects/">Projects</a>
+      <a href="/notes/" aria-current="page">Notes</a>
+      <a href="/resume.html">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+<header class="page-intro">
+  <h1>Technical notes</h1>
+  <p class="lead">Implementation notes from the robotics projects on this site.</p>
+</header>
+<nav class="contents" aria-label="Notes index">
+  <ul class="note-index">
+    <li><a href="#arm-angle">Choosing an arm angle for a 7-DoF manipulator</a><span>Inverse kinematics</span></li>
+    <li><a href="#reach-task">A minimal reaching task for PiPER</a><span>Reinforcement learning</span></li>
+  </ul>
+</nav>
+
+<article class="note" id="arm-angle">
+  <h2>Choosing an arm angle for a 7-DoF manipulator</h2>
+  <p>A seven-joint arm can hold the same end-effector pose with different elbow positions. For an S–R–S arm, the arm angle describes that remaining freedom. A solver can use it to search for a configuration that respects the joint limits.</p>
+  <h3>Find feasible angles first</h3>
+  <p>The <a href="/projects/#arm-kinematics">kinematics project</a> computes feasible arm-angle intervals from the joint bounds. It then minimizes a one-dimensional objective within those intervals. This lets the solver favor configurations farther from a joint limit while keeping the requested end-effector pose.</p>
+  <h3>Keep nearby poses on a continuous path</h3>
+  <p>For a sequence of adjacent targets, the previous joint configuration gives the solver a useful starting point. A cold start or a large target change may require evaluating multiple analytical branches to find a feasible solution.</p>
+  <p><a href="https://github.com/vanstrong12138/robotic_arm_kinematics">Read the implementation on GitHub</a></p>
+</article>
+
+<article class="note" id="reach-task">
+  <h2>A minimal reaching task for PiPER</h2>
+  <p>The <a href="/projects/#piper-rl">PiPER RL demo</a> defines the goal as moving the center of the gripper to a target point. Leaving orientation unconstrained isolates positional reaching, which makes it easier to inspect the reward and see whether the simulated arm moves toward the target.</p>
+  <h3>Start with the arm and target</h3>
+  <p>The examples show how to load the model and command the arm before training a policy. That order helps separate a problem with model setup or control from a problem with the learning environment.</p>
+  <h3>Inspect parallel training</h3>
+  <p>The Genesis example runs multiple arms in parallel. Its TensorBoard logs expose how reward changes over training, while the simulator shows individual arms and their target points.</p>
+  <p><a href="https://github.com/vanstrong12138/Piper_rl">Read the examples on GitHub</a></p>
+</article>
+  </main>
+  <footer class="shell footer">
+    <span>Khalil Lee</span>
+    <a href="https://github.com/vanstrong12138">GitHub profile</a>
+  </footer>
+</body>
+</html>
