@@ -16,4 +16,4 @@ To preview locally, run `python3 -m http.server 8000` from the repository root a
 
 Project illustrations are taken from the associated GitHub repositories: [PiPER RL](https://github.com/vanstrong12138/Piper_rl/blob/main/xml/agilex_piper/piper.png), [Robotic Arm Kinematics](https://github.com/vanstrong12138/robotic_arm_kinematics/blob/main/img/viusalize_maker.png), and [GraspGen](https://github.com/vanstrong12138/GraspGen/blob/main/doc/image-10.png).
 
-After updating the résumé, use the web page’s **Print résumé** control with A4 paper and browser headers and footers disabled to regenerate the downloadable PDF. The print stylesheet hides the extended web content.
+The print stylesheet hides the extended web content. To update the English download, use **Print résumé** with A4 paper and browser headers and footers disabled. To regenerate the Chinese download, render the Chinese page with static Noto Sans SC TrueType fonts at weights 400 and 700 and confirm that the exported PDF embeds those fonts. Open it in Apple Preview and check the Chinese text before replacing the PDF.
